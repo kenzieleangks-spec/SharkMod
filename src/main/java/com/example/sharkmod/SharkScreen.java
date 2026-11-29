@@ -6,8 +6,7 @@ import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.text.Text;
 
 public class SharkScreen extends Screen {
-    private static final int BG = 0xCC0A1A33;
-    private static final int PANEL = 0xFF12284D;
+    private static final int PANEL = 0xF012284D;
     private static final int ACCENT = 0xFF3A7BD5;
 
     public SharkScreen() {
@@ -21,12 +20,14 @@ public class SharkScreen extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        context.fill(0, 0, this.width, this.height, BG);
+        // Harus dipanggil pertama, supaya latar Minecraft digambar dulu
+        super.render(context, mouseX, mouseY, delta);
 
         int pw = 240;
         int ph = 100;
         int px = this.width / 2 - pw / 2;
         int py = this.height / 2 - ph / 2;
+
         context.fill(px, py, px + pw, py + ph, PANEL);
         context.fill(px, py, px + pw, py + 2, ACCENT);
 
@@ -34,7 +35,5 @@ public class SharkScreen extends Screen {
         int fps = MinecraftClient.getInstance().getCurrentFps();
         context.drawTextWithShadow(this.textRenderer, Text.literal("FPS: " + fps), px + 10, py + 35, 0xFFFFFF);
         context.drawTextWithShadow(this.textRenderer, Text.literal("Tekan ESC untuk menutup"), px + 10, py + 55, 0xAAAAAA);
-        
-        super.render(context, mouseX, mouseY, delta);
     }
 }
