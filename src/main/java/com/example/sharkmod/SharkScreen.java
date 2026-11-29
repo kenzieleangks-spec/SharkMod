@@ -33,8 +33,8 @@ public class SharkScreen extends Screen {
         context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("SharkMod"), this.width / 2, py + 10, 0xFFFFFF);
         int fps = MinecraftClient.getInstance().getCurrentFps();
         context.drawTextWithShadow(this.textRenderer, Text.literal("FPS: " + fps), px + 10, py + 35, 0xFFFFFF);
-        context.drawTextWithShadow(this.textRenderer, Text.literal("Tekan Shift kanan untuk menutup"), px + 10, py + 55, 0xAAAAAA);
-
+        context.drawTextWithShadow(this.textRenderer, Text.literal("Tekan ESC untuk menutup"), px + 10, py + 55, 0xAAAAAA);
+        
         super.render(context, mouseX, mouseY, delta);
     }
 }
