@@ -3,8 +3,12 @@
   "id": "sharkmod",
   "version": "${version}",
   "name": "SharkMod",
-  "description": "Mod optimasi FPS dengan GUI dark blue.",
-  "authors": [],
+  "description": "Mod optimasi FPS dengan ada nya GUI di buat oleh Cloude dan ide dari DrShark",
+  "authors": [
+    "DrShark",
+    "Kenzie",
+    "Cloude"
+  ],
   "license": "All-Rights-Reserved",
   "environment": "client",
   "entrypoints": {
